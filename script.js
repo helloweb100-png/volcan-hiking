@@ -31,7 +31,7 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
       warn2: "Este tour sale desde CDMX.",
       stName: "Escribe tu nombre para continuar.",
       stOk: "Abriendo WhatsApp…",
-      title: "Volcán Hiking | Tours de hiking al Iztaccíhuatl y La Malinche desde Puebla y CDMX",
+      title: "Volcan Hiking | Tours de hiking al Iztaccíhuatl y La Malinche desde Puebla y CDMX",
       desc: "Hiking guiado en el Iztaccíhuatl y La Malinche con salidas desde Puebla y CDMX. Grupos de máximo 10, transporte a tu hotel, alimentos y baño turco. Reserva por WhatsApp.",
       wk: ["L", "M", "M", "J", "V", "S", "D"]
     },
@@ -41,7 +41,7 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
       warn2: "This tour departs from Mexico City.",
       stName: "Please enter your name to continue.",
       stOk: "Opening WhatsApp…",
-      title: "Volcán Hiking | Guided hiking tours to Iztaccíhuatl and La Malinche from Puebla and Mexico City",
+      title: "Volcan Hiking | Guided hiking tours to Iztaccíhuatl and La Malinche from Puebla and Mexico City",
       desc: "Guided hiking on Iztaccíhuatl and La Malinche departing from Puebla and Mexico City. Groups of 10 at most, hotel transport, food and steam bath. Book on WhatsApp.",
       wk: ["M", "T", "W", "T", "F", "S", "S"],
       ld: "PREPARING THE CLIMB", skip: "Skip to content",
@@ -111,7 +111,7 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
       i7: "Round-trip transport to your hotel within the area", i8: "Steam bath (departing from Puebla, routes 01 to 03)", i9: "Relaxing massage: optional, paid separately",
       iw: "What to bring", w1: "Sunscreen", w2: "Cap", w3: "Non-slip boots or sneakers", w4: "Trekking pants, shorts, sweatpants or comfortable leggings",
       w5: "One extra pair of socks", w6: "An extra change of clothes", cb: "I've got everything, I want to book", cbn: "Check what you already have",
-      ae: "ABOUT US", ah: "We are <em>Volcán Hiking</em>",
+      ae: "ABOUT US", ah: "We are <em>Volcan Hiking</em>",
       ap: "A hiking company that takes travelers to the volcanoes of Puebla, with departures from Puebla and Mexico City. We believe the mountain is best enjoyed with small groups, good food and a finish that takes care of your body.",
       pi1: "Groups of 10 at most", pi2: "We pick you up at your hotel", pi3: "A steam bath to finish", fe: "Find us on",
       rv1: "Your review will be the next one. Tell us how the mountain treated you.", rv2: "Leave my review",
@@ -156,12 +156,12 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
     const tr = TOURS[id];
     if (!tr) return msgGeneral();
     return lang === "en"
-      ? "Hi Volcán Hiking, I'd like to book *" + tr.en + "* (" + tr.vol + "). Which date is available (Tue, Wed or Thu)?"
-      : "Hola Volcán Hiking, quiero reservar *" + tr.es + "* (" + tr.vol + "). ¿Qué fecha tienen disponible (mar, mié o jue)?";
+      ? "Hi Volcan Hiking, I'd like to book *" + tr.en + "* (" + tr.vol + "). Which date is available (Tue, Wed or Thu)?"
+      : "Hola Volcan Hiking, quiero reservar *" + tr.es + "* (" + tr.vol + "). ¿Qué fecha tienen disponible (mar, mié o jue)?";
   }
   const msgGeneral = () => lang === "en"
-    ? "Hi Volcán Hiking, I'd like information about your volcano departures."
-    : "Hola Volcán Hiking, quiero información de sus salidas a los volcanes.";
+    ? "Hi Volcan Hiking, I'd like information about your volcano departures."
+    : "Hola Volcan Hiking, quiero información de sus salidas a los volcanes.";
 
   function msgFor(el) {
     const k = el.dataset.wa;
@@ -170,8 +170,8 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
       ? "Hi, I'd like a quote for the Matlalcuéyetl (La Malinche) tour departing from Mexico City."
       : "Hola, quiero cotizar el tour Matlalcuéyetl (La Malinche) saliendo desde CDMX.";
     if (k === "steam") return lang === "en"
-      ? "Hi Volcán Hiking, I'd like to book a departure with the steam bath on return."
-      : "Hola Volcán Hiking, quiero reservar una salida con baño turco al regreso.";
+      ? "Hi Volcan Hiking, I'd like to book a departure with the steam bath on return."
+      : "Hola Volcan Hiking, quiero reservar una salida con baño turco al regreso.";
     if (k === "float") return activeTour ? msgTour(activeTour) : msgGeneral();
     return msgGeneral();
   }
@@ -192,9 +192,9 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
     const n = o.pax;
     let m;
     if (lang === "en") {
-      m = "Hi Volcán Hiking, " + (o.name ? "I'm " + o.name + ". " : "") + "I'd like to book *" + tr.en + "* (" + tr.vol + ") on " + day + " for " + n + (n === 1 ? " person" : " people") + ", departing from " + origin + ".";
+      m = "Hi Volcan Hiking, " + (o.name ? "I'm " + o.name + ". " : "") + "I'd like to book *" + tr.en + "* (" + tr.vol + ") on " + day + " for " + n + (n === 1 ? " person" : " people") + ", departing from " + origin + ".";
     } else {
-      m = "Hola Volcán Hiking, " + (o.name ? "soy " + o.name + ". " : "") + "quiero reservar *" + tr.es + "* (" + tr.vol + ") el " + day + " para " + n + (n === 1 ? " persona" : " personas") + ", saliendo desde " + origin + ".";
+      m = "Hola Volcan Hiking, " + (o.name ? "soy " + o.name + ". " : "") + "quiero reservar *" + tr.es + "* (" + tr.vol + ") el " + day + " para " + n + (n === 1 ? " persona" : " personas") + ", saliendo desde " + origin + ".";
     }
     if (o.extra) m += " " + o.extra;
     return m;
