@@ -7,7 +7,7 @@
 const WHATSAPP = "2212436515";
 
 /* Enlaces externos del negocio. Vacíos = no se muestran (el cliente aún no los entrega). */
-const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
+const LINKS = { instagram: "https://www.instagram.com/volcan.hikingmexico", tripadvisor: "", getyourguide: "", review: "" };
 
 (function () {
   "use strict";
@@ -45,11 +45,15 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
       desc: "Guided hiking on Iztaccíhuatl and La Malinche departing from Puebla and Mexico City. Groups of 10 at most, hotel transport, food and steam bath. Book on WhatsApp.",
       wk: ["M", "T", "W", "T", "F", "S", "S"],
       ld: "PREPARING THE CLIMB", skip: "Skip to content",
-      n1: "Routes", n2: "Calendar", n3: "What's included", n4: "About us", n5: "FAQ", nb: "Book", mAria: "Open menu",
+      n1: "Routes", n2: "Calendar", n3: "What's included", n4: "About us", n5: "FAQ", n6: "Gallery", nb: "Book", mAria: "Open menu",
       eb1: "GUIDED HIKING · IZTACCÍHUATL", eb2: "GUIDED HIKING · LA MALINCHE", eb3: "GUIDED HIKING · FROM PUEBLA AND MEXICO CITY",
       h1a: "Climb before the sun.", h1b: "Come down with the volcano in your soul.",
       hsub: "Guided hikes on Iztaccíhuatl and La Malinche with hotel pickup, mountain fuel and a steam bath on return. Groups of 10 at most.",
       c1: "I want my spot on the next departure", c2: "See the 4 routes",
+      qsl: "Read who we are", qsh: "Who <em>we are</em>",
+      qs1: "I'm Daniel, a mountain guide from Puebla and founder of Volcán Hiking. After more than 20 years exploring mountains and traveling through corners of Europe, Central America and South America, I've learned that every adventure begins long before the first step: with the excitement of discovering a new place, curiosity and plenty of questions.",
+      qs2: "Today I share this passion with a team of bilingual guides who believe in the mountain as a way to connect with nature, people and cultures. We guide you on Iztaccíhuatl and La Malinche, two volcanoes of Puebla.",
+      qs3: "At Volcán Hiking we don't sell hikes: we design experiences and walk with you step by step, person to person, so that you discover the mountain, its silence and the richness of our culture. Always with respect for the environment, taking care of every footprint we leave.",
       s1l: "routes", s2l: "people max. per group", s3l: "fixed departures", scroll: "Scroll to climb",
       mq4: "MAX. 10 PEOPLE", mq5: "TUESDAY · WEDNESDAY · THURSDAY", mq6: "STEAM BATH ON RETURN",
       mfe: "What nobody tells you about sunrise",
@@ -74,14 +78,14 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
       p2c: "Steam bath with aromatic herbs. Optional massage.",
       c5: "Count me in for La Malinche", c5b: "Quote from Mexico City",
       p3e: "Sunrise on La Malinche · from Puebla only",
-      p3t: "Citlalli means “star” in Nahuatl. This adventure begins when the city sleeps.",
-      p3m: "<p>At 11:00 pm we pick you up at your hotel. While everyone rests, you draw near the mountain. You walk in the early hours under a sky full of stars, the cold awakens your senses and silence keeps you company. Little by little, the horizon lights up.</p><p>When the sun rises over La Malinche, you understand why staying up all night was worth it. Few moments feel as big as watching the day be born from a mountain.</p><p>Return ritual: after a night among the stars and an unforgettable sunrise, the body asks for rest. A traditional steam bath with aromatic herbs awaits you: warm steam, scents of the earth and silence. Tired legs relax, and the night closes with a deep peace.</p>",
+      p3t: "At 11:00 pm we pick you up at your hotel. While the city sleeps, you set out to meet the mountain. Tonight you will climb La Malinche to welcome the day from its heights.",
+      p3m: "<p>The climb begins. We start at 3,100 meters, among pines, oaks and firs. You walk in the early hours, guided by the rhythm of your steps and under the night sky. The cold awakens your senses, the scent of the forest wraps around you and silence becomes part of the path.</p><p>The forest opens. Little by little the trees fall behind and the alpine bunchgrass appears, a sea of high-altitude grass. The air grows thinner and every step asks for calm, breath and presence. Here it is not about getting there fast, but about moving forward with yourself.</p><p>The volcanic ridge. The terrain changes and reveals the history of the mountain, marked by ancient explosive eruptions and by the collapse of its crater. As you walk its last slopes, the horizon begins to light up.</p><p>The summit, at 4,462 meters. After more than 1,300 meters of elevation gain, the landscape opens in every direction. The sun appears, the light uncovers the valleys and volcanoes, and the tiredness changes meaning. It is one of those summits where you fall silent without realizing it. There you understand why staying up all night was worth it.</p><p>Return ritual. After a night of walking and an unforgettable sunrise, your body asks for rest. A steam bath with aromatic herbs awaits you: warm steam, scents of the earth and silence. Your legs relax, your breathing settles and the experience closes with a deep peace.</p><p>You climb a mountain. You come back with a sunrise that stays with you.</p>",
       p3a: "Clock: departure at 11:00 pm, sunrise on La Malinche", clk: "→ sunrise",
       p3c: "Optional relaxing massage on return; confirm it a day before.",
       c6: "I want to walk under the stars",
-      p4e: "Iztaccíhuatl · expert level · from Mexico City",
-      p4t: "There are mountains you look at. And there are mountains that call you.",
-      p4m: "<p>Cuautli is the eagle, symbol of the most feared warriors of the Mexica world, who chose it as an emblem of courage and vision. This route carries its name because it demands the same: patience, strength and a long gaze.</p><p>It all begins in the early hours, with the world still asleep. Arriving at La Joya, Iztaccíhuatl appears immense, like a white woman sleeping beneath the sky. There are no easy paths here: there are slopes that demand respect, ever thinner air and a horizon that opens with every step.</p><p>You climb to the rhythm of your breathing, and as you advance the noise and rush of the world below grow small. Among volcanic rock and silence you reach the refuge, at 4,780 meters.</p><p>It is the route you tell about years later. The one you do for yourself, not for the photo.</p>",
+      p4e: "Iztaccíhuatl · expert level",
+      p4t: "They say the most feared warriors of the Mexica world chose Cuautli, the eagle, as an emblem of courage and vision. This route carries its name because it asks the same of whoever dares to walk it: patience, strength and a long gaze.",
+      p4m: "<p>Your story begins in the early hours, when the world is still asleep. You arrive at La Joya and there she is, Iztaccíhuatl, immense, like a white woman sleeping beneath the sky. While we get ready for the crossing, you look at her in silence and know there will be no easy paths. You breathe deep and take the first step.</p><p>The mountain wastes no time testing you. The first slopes pull your body out of its comfort zone and the air grows thinner and thinner, until you reach the first portillo, at 4,100 meters. You catch your breath, lift your gaze and keep going toward the second, the Guglia portillo, at 4,370. From there the valley unfolds at your feet. Your legs already feel the effort, but the noise and rush of the world below have grown small.</p><p>After hydrating, you head for Amacuilécatl, the third portillo, at 4,524 meters. The trail steepens and the loose gravel makes you walk with patience, to the rhythm of your breathing. Don't give it all away yet, because the mountain has saved its challenge for the end.</p><p>Then comes the Ojo de Buey, the fourth portillo, and with it the mythical Jabonero pass: steep, with loose rocks and slippery terrain. Here all your senses awaken. Every foothold matters, every step is decided calmly. You no longer think about what you left behind or what you will do tomorrow. There is only the rock, your breathing and the will to go on.</p><p>And suddenly, among volcanic rock and silence, the Refugio de los Cien appears, at 4,780 meters. You stop. The horizon opens before you and you look at the path that a few hours ago seemed impossible. Like the eagle, you now see far, and also within yourself.</p><p>Years from now you will still be telling this story. Not because of the photograph you took, but because of what you discovered while climbing. Because there are routes you walk once and that stay with you forever.</p><p>Cuautli awaits you. Come and write your own story.</p>",
       p4a: "Elevation profile up to 4,780 meters at the Refugio",
       p4c: "Expert level. Minimum 2 people.", c7: "I'm ready for Cuautli",
       ia: "All routes include: pasta, water, electrolytes, fruit, an energy bar and round-trip transport to your hotel within the area.",
@@ -103,8 +107,8 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
       plt: "Plan your departure", pl1: "Tour", pl2: "Day", pl3: "People", pl4: "Departing from",
       dMar: "Tue", dMie: "Wed", dJue: "Thu", paxM: "Fewer people", paxP: "More people", plp: "Your message", c10: "Reserve my day",
       se: "After the volcano, the steam", sh: "Your reward: <em>steam and silence</em>",
-      sp1: "On the way down, close the day with a 45-minute steam bath in Puebla —with aromatic herbs on the La Malinche routes—. Included when departing from Puebla.",
-      sp2: "Want more? Optional relaxing massage on return (from Puebla only): confirm it a day before; its cost is not included.",
+      sp1: "The mountain has already given you its sunrise; now it's your body's turn to receive its reward. On the way down, close the day in Puebla with a 45-minute steam bath. Let the warm steam wrap around you while your legs relax, your breathing settles and the silence helps you savor everything you have just lived. Included on departures from Puebla.",
+      sp2: "Want to pamper yourself a little more? Extend your rest with a relaxing massage on return and let the tiredness slip away little by little. Optional, at an additional cost and available only on departures from Puebla. Confirm it a day before.",
       c11: "I want my steam bath on the way down",
       ie: "WHAT'S INCLUDED AND WHAT TO BRING", ih: "Everything sorted, <em>you just walk</em>", iy: "Included",
       i1: "Pasta", i2: "1.5 L of water", i3: "Electrolytes", i4: "Sports drink or coconut water", i5: "Banana and apple", i6: "Energy bar",
@@ -114,6 +118,8 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
       ae: "ABOUT US", ah: "We are <em>Volcan Hiking</em>",
       ap: "A hiking company that takes travelers to the volcanoes of Puebla, with departures from Puebla and Mexico City. We believe the mountain is best enjoyed with small groups, good food and a finish that takes care of your body.",
       pi1: "Groups of 10 at most", pi2: "We pick you up at your hotel", pi3: "A steam bath to finish", fe: "Find us on",
+      ge: "GALLERY", gh: "Moments on <em>the mountain</em>", gm: "See more photos",
+      lbl: "Photo gallery", lbc: "Close", lbp: "Previous photo", lbn: "Next photo",
       rv1: "Your review will be the next one. Tell us how the mountain treated you.", rv2: "Leave my review",
       fqe: "FREQUENTLY ASKED QUESTIONS", fqh: "What almost everyone asks <em>before climbing</em>", fqo: "Another question? Message us on WhatsApp",
       q1: "Which days do you depart?", a1: "Tuesday, Wednesday and Thursday.",
@@ -169,6 +175,9 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
     if (k === "cdmx2") return lang === "en"
       ? "Hi, I'd like a quote for the Matlalcuéyetl (La Malinche) tour departing from Mexico City."
       : "Hola, quiero cotizar el tour Matlalcuéyetl (La Malinche) saliendo desde CDMX.";
+    if (k === "cdmx4") return lang === "en"
+      ? "Hi, I'd like a quote for the Cuautli (Iztaccíhuatl) tour departing from Mexico City."
+      : "Hola, quiero cotizar el tour Cuautli (Iztaccíhuatl) saliendo desde CDMX.";
     if (k === "steam") return lang === "en"
       ? "Hi Volcan Hiking, I'd like to book a departure with the steam bath on return."
       : "Hola Volcan Hiking, quiero reservar una salida con baño turco al regreso.";
@@ -902,6 +911,69 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
     setInterval(tip, 40000);
   }
 
+  /* Galería: «Ver más fotos» y visor a pantalla completa */
+  function initGallery() {
+    const grid = $("#galGrid");
+    if (!grid) return;
+    const items = $$("a[data-gal]", grid);
+    const more = $("#galMore");
+    const hiddenItems = () => $$(".gal-i[hidden]", grid);
+    if (more) {
+      if (!hiddenItems().length) more.hidden = true;
+      more.addEventListener("click", () => {
+        hiddenItems().slice(0, 24).forEach((li) => { li.hidden = false; });
+        if (!hiddenItems().length) more.hidden = true;
+      });
+    }
+    const lb = $("#lb"), img = $("#lbImg"), cap = $("#lbCap");
+    const bClose = $("#lbClose"), bPrev = $("#lbPrev"), bNext = $("#lbNext");
+    if (!lb || !img || !items.length) return;
+    let cur = 0, opener = null, x0 = null;
+    const show = (i) => {
+      cur = (i + items.length) % items.length;
+      const th = $("img", items[cur]);
+      img.src = items[cur].href;
+      img.alt = th ? th.alt : "";
+      if (cap) cap.textContent = (cur + 1) + " / " + items.length;
+    };
+    const open = (i, from) => {
+      opener = from;
+      show(i);
+      lb.hidden = false;
+      document.body.classList.add("lb-open");
+      bClose.focus();
+    };
+    const close = () => {
+      lb.hidden = true;
+      document.body.classList.remove("lb-open");
+      img.removeAttribute("src");
+      if (opener) opener.focus();
+    };
+    items.forEach((a, i) => a.addEventListener("click", (e) => { e.preventDefault(); open(i, a); }));
+    bClose.addEventListener("click", close);
+    bPrev.addEventListener("click", () => show(cur - 1));
+    bNext.addEventListener("click", () => show(cur + 1));
+    lb.addEventListener("click", (e) => { if (e.target === lb || e.target.classList.contains("lb-fig")) close(); });
+    document.addEventListener("keydown", (e) => {
+      if (lb.hidden) return;
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowLeft") show(cur - 1);
+      else if (e.key === "ArrowRight") show(cur + 1);
+      else if (e.key === "Tab") {
+        const f = [bClose, bPrev, bNext], k = f.indexOf(document.activeElement);
+        e.preventDefault();
+        f[(k + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+      }
+    });
+    lb.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener("touchend", (e) => {
+      if (x0 == null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      x0 = null;
+      if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+  }
+
   /* Imágenes remotas que fallan: se ocultan y queda el fondo de respaldo */
   function initImgFallback() {
     $$("img[data-fb]").forEach((img) => {
@@ -930,7 +1002,7 @@ const LINKS = { instagram: "", tripadvisor: "", getyourguide: "", review: "" };
     $$("[data-count]").forEach((c) => { c.textContent = "0"; });
     if (start !== "es") applyLang(start);
     else { refreshWA(); }
-    initHeader(); initEyebrow(); initTilt(); initSteam(); initPlanner(); initForm(); initChecklist(); initFaq(); initLinks(); initFloat(); initImgFallback();
+    initHeader(); initEyebrow(); initTilt(); initSteam(); initPlanner(); initForm(); initChecklist(); initFaq(); initLinks(); initFloat(); initGallery(); initImgFallback();
     initReveal();
     initProfiles(); initStars(); initParticles();
     updatePlanner(); updateChecklist();
