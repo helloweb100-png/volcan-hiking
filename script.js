@@ -911,6 +911,18 @@ const LINKS = { instagram: "https://www.instagram.com/volcan.hikingmexico", trip
     setInterval(tip, 40000);
   }
 
+  /* Portada: las fotos van cambiando una a una (si el visitante prefiere menos movimiento, se queda la primera) */
+  function initHeroSlides() {
+    const slides = $$(".hero-slide");
+    if (slides.length < 2 || RM) return;
+    let i = 0;
+    setInterval(() => {
+      slides[i].classList.remove("on");
+      i = (i + 1) % slides.length;
+      slides[i].classList.add("on");
+    }, 6500);
+  }
+
   /* Galería: «Ver más fotos» y visor a pantalla completa */
   function initGallery() {
     const grid = $("#galGrid");
@@ -1002,7 +1014,7 @@ const LINKS = { instagram: "https://www.instagram.com/volcan.hikingmexico", trip
     $$("[data-count]").forEach((c) => { c.textContent = "0"; });
     if (start !== "es") applyLang(start);
     else { refreshWA(); }
-    initHeader(); initEyebrow(); initTilt(); initSteam(); initPlanner(); initForm(); initChecklist(); initFaq(); initLinks(); initFloat(); initGallery(); initImgFallback();
+    initHeader(); initEyebrow(); initTilt(); initSteam(); initPlanner(); initForm(); initChecklist(); initFaq(); initLinks(); initFloat(); initHeroSlides(); initGallery(); initImgFallback();
     initReveal();
     initProfiles(); initStars(); initParticles();
     updatePlanner(); updateChecklist();
